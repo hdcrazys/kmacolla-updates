@@ -1,10 +1,10 @@
 {
     "version":  "2.2.2",
     "channel":  "stable",
-    "releasedAt":  "2026-12-25T23:25:42Z",
+    "releasedAt":  "2026-12-25T23:44:49Z",
     "url":  "https://github.com/hdcrazys/kmacolla-updates/releases/download/v2.2.2/kmacolla-2.2.2.zip",
-    "sha256":  "145CE09CFA8709A33AEE3D013B38C49A4EE3EEB290BE824850C28EF1241D612A",
-    "sizeBytes":  72665407,
+    "sha256":  "A492843CD4C165DDB7D967805A6298A897D18454F089B6E7F56DAA9A5002CE58",
+    "sizeBytes":  72467759,
     "mandatory":  false,
-    "notes":  "Girdi yolu yalnizca HID filtre: surucu hazir degilse tus gonderilmez, izleme surer. Global klavye/fare kancasi acilista kurulmaz, yalnizca tus ogretmede acilir. Ekran okuma BitBlt + PrintWindow; DXGI ve WGC zincirden cikarildi. Oyun surecinin adi en dusuk yetkili sorguyla okunur. AGENTS.md Bolum 10: geri alinmis kararlar ve kilitleyen testler."
+    "notes":  "Girdi yolu yalnizca HID filtre: surucu hazir degilse tus gonderilmez, izleme surer. Global klavye/fare kancasi acilista kurulmaz, yalnizca tus ogretmede acilir. Ekran okuma BitBlt + PrintWindow; DXGI ve WGC zincirden cikarildi. Oyun surecinin adi en dusuk yetkili sorguyla okunur. Guncelleme paketi surucu kiti tasimaz; kit yalnizca kurulum paketinde."
 }
