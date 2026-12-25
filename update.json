@@ -1,10 +1,10 @@
 {
-    "version":  "2.2.1",
+    "version":  "2.2.2",
     "channel":  "stable",
-    "releasedAt":  "2026-12-25T22:04:27Z",
-    "url":  "https://github.com/hdcrazys/kmacolla-updates/releases/download/v2.2.1/kmacolla-2.2.1.zip",
-    "sha256":  "C7755B98B296C37CC9DA7700177C373D7E2761B0993F6E76A658392B1D8C5A62",
-    "sizeBytes":  72662044,
+    "releasedAt":  "2026-12-25T23:25:42Z",
+    "url":  "https://github.com/hdcrazys/kmacolla-updates/releases/download/v2.2.2/kmacolla-2.2.2.zip",
+    "sha256":  "145CE09CFA8709A33AEE3D013B38C49A4EE3EEB290BE824850C28EF1241D612A",
+    "sizeBytes":  72665407,
     "mandatory":  false,
-    "notes":  "kmacolla 2.2.1 - 70 level asas farm/PvP, okcu farm/PvP, 3 ve 5 kombo presetleri; oto skill tarama, oto farm, PvP modulleri; HID filtre zinciri; ACMCOPY yakalama sirasi"
+    "notes":  "Girdi yolu yalnizca HID filtre: surucu hazir degilse tus gonderilmez, izleme surer. Global klavye/fare kancasi acilista kurulmaz, yalnizca tus ogretmede acilir. Ekran okuma BitBlt + PrintWindow; DXGI ve WGC zincirden cikarildi. Oyun surecinin adi en dusuk yetkili sorguyla okunur. AGENTS.md Bolum 10: geri alinmis kararlar ve kilitleyen testler."
 }
