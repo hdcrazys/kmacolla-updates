@@ -1,10 +1,10 @@
 {
     "version":  "2.1.0",
     "channel":  "stable",
-    "releasedAt":  "2026-12-25T15:47:28Z",
+    "releasedAt":  "2026-12-25T16:28:54Z",
     "url":  "https://github.com/hdcrazys/kmacolla-updates/releases/download/v2.1.0/kmacolla-2.1.0.zip",
-    "sha256":  "CC9BCCE1B17CC943AA7DDC5D8C2F1D647BF70C88FBD2316040FD90D290AB9690",
-    "sizeBytes":  72625756,
+    "sha256":  "48D5198B901488978B478A57CA0CA2A322D34A1AD4F3641C89F88775BE215985",
+    "sizeBytes":  72636045,
     "mandatory":  false,
-    "notes":  "Acilista otomatik guncelleme kontrolu, Guncelleme var bildirimi, coklu ayna destegi, veri havuzu"
+    "notes":  "Acilista otomatik guncelleme kontrolu, Guncelleme var bildirimi, coklu ayna destegi, veri havuzu, README paket icinde"
 }
