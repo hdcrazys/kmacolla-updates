@@ -1,10 +1,10 @@
 {
-    "version":  "2.1.0",
+    "version":  "2.2.1",
     "channel":  "stable",
-    "releasedAt":  "2026-12-25T16:28:54Z",
-    "url":  "https://github.com/hdcrazys/kmacolla-updates/releases/download/v2.1.0/kmacolla-2.1.0.zip",
-    "sha256":  "48D5198B901488978B478A57CA0CA2A322D34A1AD4F3641C89F88775BE215985",
-    "sizeBytes":  72636045,
+    "releasedAt":  "2026-12-25T22:04:27Z",
+    "url":  "https://github.com/hdcrazys/kmacolla-updates/releases/download/v2.2.1/kmacolla-2.2.1.zip",
+    "sha256":  "C7755B98B296C37CC9DA7700177C373D7E2761B0993F6E76A658392B1D8C5A62",
+    "sizeBytes":  72662044,
     "mandatory":  false,
-    "notes":  "Acilista otomatik guncelleme kontrolu, Guncelleme var bildirimi, coklu ayna destegi, veri havuzu, README paket icinde"
+    "notes":  "kmacolla 2.2.1 - 70 level asas farm/PvP, okcu farm/PvP, 3 ve 5 kombo presetleri; oto skill tarama, oto farm, PvP modulleri; HID filtre zinciri; ACMCOPY yakalama sirasi"
 }
