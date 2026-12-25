@@ -1,10 +1,10 @@
 {
-    "version":  "2.2.2",
+    "version":  "2.2.3",
     "channel":  "stable",
-    "releasedAt":  "2026-12-25T23:44:49Z",
-    "url":  "https://github.com/hdcrazys/kmacolla-updates/releases/download/v2.2.2/kmacolla-2.2.2.zip",
-    "sha256":  "A492843CD4C165DDB7D967805A6298A897D18454F089B6E7F56DAA9A5002CE58",
-    "sizeBytes":  72467759,
+    "releasedAt":  "2026-12-25T23:57:29Z",
+    "url":  "https://github.com/hdcrazys/kmacolla-updates/releases/download/v2.2.3/kmacolla-2.2.3.zip",
+    "sha256":  "91648AF5CAFF1C7FFCA141BAF94EB053066E123AA1A96AF432E4417AED63A879",
+    "sizeBytes":  72665897,
     "mandatory":  false,
-    "notes":  "Girdi yolu yalnizca HID filtre: surucu hazir degilse tus gonderilmez, izleme surer. Global klavye/fare kancasi acilista kurulmaz, yalnizca tus ogretmede acilir. Ekran okuma BitBlt + PrintWindow; DXGI ve WGC zincirden cikarildi. Oyun surecinin adi en dusuk yetkili sorguyla okunur. Guncelleme paketi surucu kiti tasimaz; kit yalnizca kurulum paketinde."
+    "notes":  "Ana pencereye Ustte Tut dugmesi eklendi; ayar profilde saklanir. HID Filtre surucu kiti guncelleme paketine geri alindi; kurulum ve guncelleme paketlerinin ikisi de kiti tasir. Girdi yolu yalnizca HID filtre, ekran okuma BitBlt + PrintWindow."
 }
