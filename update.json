@@ -1,10 +1,10 @@
 {
-    "version":  "2.2.4",
+    "version":  "2.2.5",
     "channel":  "stable",
-    "releasedAt":  "2026-12-26T00:09:54Z",
-    "url":  "https://github.com/hdcrazys/kmacolla-updates/releases/download/v2.2.4/kmacolla-2.2.4.zip",
-    "sha256":  "506CF318C8F9DAFD838ECE548E6F6ED6FAF29CEF966AC1EE0927DF44F0037329",
-    "sizeBytes":  72667016,
+    "releasedAt":  "2026-12-26T00:58:59Z",
+    "url":  "https://github.com/hdcrazys/kmacolla-updates/releases/download/v2.2.5/kmacolla-2.2.5.zip",
+    "sha256":  "F40EC2B764824A768C714E5B5BB7872FA2122D5F9EF0D51EE2365AD99DA78811",
+    "sizeBytes":  72667402,
     "mandatory":  false,
-    "notes":  "Güncelleme indirilirken pencere yanıt vermeye devam eder ve ilerleme yüzdesi gösterilir. Paket boyutu ve SHA-256 özeti doğrulanır. Başarısız indirmeler önceki doğrulanmış paketi korur."
+    "notes":  "Ayarlar bölümünden ekran bölgeleri ve seviye profilleriyle birlikte yerel yedek alınabilir. Geri yükleme öncesinde mevcut profil otomatik yedeklenir. Güncelleme ve veri havuzu ayarları korunur."
 }
