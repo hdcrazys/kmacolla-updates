@@ -1,10 +1,10 @@
 {
-    "version":  "2.2.5",
+    "version":  "2.3.0",
     "channel":  "stable",
-    "releasedAt":  "2026-12-26T00:58:59Z",
-    "url":  "https://github.com/hdcrazys/kmacolla-updates/releases/download/v2.2.5/kmacolla-2.2.5.zip",
-    "sha256":  "F40EC2B764824A768C714E5B5BB7872FA2122D5F9EF0D51EE2365AD99DA78811",
-    "sizeBytes":  72667402,
+    "releasedAt":  "2026-12-26T12:13:30Z",
+    "url":  "https://github.com/hdcrazys/kmacolla-updates/releases/download/v2.3.0/kmacolla-2.3.0.zip",
+    "sha256":  "860CD77C64E489B65E4AD0B2F5FC34143212B3542EAB78C72A3CBE38AFCB6572",
+    "sizeBytes":  72675490,
     "mandatory":  false,
-    "notes":  "Ayarlar bölümünden ekran bölgeleri ve seviye profilleriyle birlikte yerel yedek alınabilir. Geri yükleme öncesinde mevcut profil otomatik yedeklenir. Güncelleme ve veri havuzu ayarları korunur."
+    "notes":  "VIP güvenli noktaya dönüş, çanta ve ağırlık okuma, çift doğrulama ve tuş çakışması denetimi eklendi. Arayüz ve kısayol ayarları iyileştirildi. VIP dönüş varsayılan olarak kapalıdır."
 }
