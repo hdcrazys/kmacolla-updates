@@ -1,10 +1,10 @@
 {
-    "version":  "2.2.3",
+    "version":  "2.2.4",
     "channel":  "stable",
-    "releasedAt":  "2026-12-25T23:57:29Z",
-    "url":  "https://github.com/hdcrazys/kmacolla-updates/releases/download/v2.2.3/kmacolla-2.2.3.zip",
-    "sha256":  "91648AF5CAFF1C7FFCA141BAF94EB053066E123AA1A96AF432E4417AED63A879",
-    "sizeBytes":  72665897,
+    "releasedAt":  "2026-12-26T00:09:54Z",
+    "url":  "https://github.com/hdcrazys/kmacolla-updates/releases/download/v2.2.4/kmacolla-2.2.4.zip",
+    "sha256":  "506CF318C8F9DAFD838ECE548E6F6ED6FAF29CEF966AC1EE0927DF44F0037329",
+    "sizeBytes":  72667016,
     "mandatory":  false,
-    "notes":  "Ana pencereye Ustte Tut dugmesi eklendi; ayar profilde saklanir. HID Filtre surucu kiti guncelleme paketine geri alindi; kurulum ve guncelleme paketlerinin ikisi de kiti tasir. Girdi yolu yalnizca HID filtre, ekran okuma BitBlt + PrintWindow."
+    "notes":  "Güncelleme indirilirken pencere yanıt vermeye devam eder ve ilerleme yüzdesi gösterilir. Paket boyutu ve SHA-256 özeti doğrulanır. Başarısız indirmeler önceki doğrulanmış paketi korur."
 }
